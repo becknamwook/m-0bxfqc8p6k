@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2026-12-27(일) 새벽 4자 회의록 — 최종본</title>
+<style>
+  :root{
+    --navy-900:#0b1f3a;
+    --navy-800:#102a4c;
+    --navy-700:#163861;
+    --navy-600:#1e4a7d;
+    --navy-tint:#eef3f9;
+    --navy-line:#d5e0ee;
+    --ink:#16202e;
+    --body:#2c3a4d;
+    --muted:#64748b;
+    --bg:#f2f5f9;
+    --card:#ffffff;
+    --line:#e3e8ef;
+    --radius:16px;
+    --shadow:0 4px 16px rgba(11,31,58,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--body);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.7;font-size:16px;
+    word-break:keep-all;overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  .hero{
+    background:linear-gradient(160deg,#0b1f3a 0%,#163861 58%,#1e4a7d 100%);
+    color:#fff;padding:42px 20px 34px;
+  }
+  .hero-inner{max-width:760px;margin:0 auto}
+  .kicker{
+    display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;
+    color:#a9c6ea;border:1px solid rgba(169,198,234,.45);border-radius:999px;padding:3px 12px;
+  }
+  h1{
+    font-size:clamp(22px,5.4vw,30px);line-height:1.3;margin:14px 0 8px;
+    font-weight:800;letter-spacing:-.02em;color:#fff;
+  }
+  .hero-sub{font-size:14.5px;color:#c9d9ec;margin:0 0 20px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);
+    border-radius:10px;padding:7px 12px;font-size:13px;color:#e6eef8;line-height:1.45;
+  }
+  .chip b{color:#fff;font-weight:700;margin-right:4px}
+
+  main{max-width:760px;margin:0 auto;padding:28px 16px 8px}
+  .part{scroll-margin-top:12px}
+  .part-head{margin:34px 2px 14px}
+  .part:first-child .part-head{margin-top:4px}
+  .part-no{
+    display:inline-block;background:var(--navy-800);color:#fff;font-size:11.5px;
+    font-weight:800;letter-spacing:.12em;border-radius:6px;padding:3px 9px;margin-bottom:8px;
+  }
+  .part-head h2{font-size:clamp(20px,4.6vw,24px);color:var(--navy-900);margin:0;letter-spacing:-.02em;line-height:1.3}
+  .part-desc{font-size:13.5px;color:var(--muted);margin:5px 0 0}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:20px 20px 18px;margin-bottom:14px;
+  }
+  .card h3{
+    font-size:17px;color:var(--navy-800);margin:0 0 12px;
+    display:flex;align-items:center;gap:9px;letter-spacing:-.01em;line-height:1.35;
+  }
+  .card h3 .idx{
+    display:inline-flex;align-items:center;justify-content:center;flex:none;
+    width:26px;height:26px;border-radius:8px;background:var(--navy-tint);
+    color:var(--navy-700);font-size:12.5px;font-weight:800;
+  }
+  .card h4{font-size:14.5px;color:var(--navy-700);margin:16px 0 6px;letter-spacing:-.01em}
+  .card h4:first-child{margin-top:0}
+  .card p{margin:0 0 8px;font-size:15px}
+  .card p:last-child{margin-bottom:0}
+
+  ul.dot{margin:0;padding:0;list-style:none}
+  ul.dot li{position:relative;padding-left:17px;margin:7px 0;font-size:15px}
+  ul.dot li::before{
+    content:"";position:absolute;left:2px;top:.64em;width:6px;height:6px;
+    border-radius:50%;background:var(--navy-600);
+  }
+  ul.dot li:first-child{margin-top:0}
+  ul.dot li:last-child{margin-bottom:0}
+  ul.dot ul{margin:4px 0 0;padding:0;list-style:none}
+  ul.dot ul li{margin:4px 0;font-size:14.5px;color:var(--body)}
+  ul.dot ul li::before{background:#8aa7c9;width:5px;height:5px}
+
+  ol.flow{counter-reset:step;list-style:none;margin:0;padding:0}
+  ol.flow li{
+    counter-increment:step;position:relative;padding:0 0 0 36px;margin:0 0 12px;font-size:15px;
+  }
+  ol.flow li:last-child{margin-bottom:0}
+  ol.flow li::before{
+    content:counter(step);position:absolute;left:0;top:.12em;width:24px;height:24px;
+    border-radius:50%;background:var(--navy-800);color:#fff;font-size:12.5px;font-weight:700;
+    display:flex;align-items:center;justify-content:center;line-height:1;
+  }
+  ol.num{margin:0;padding-left:20px}
+  ol.num li{margin:6px 0;font-size:15px}
+  ol.num li:first-child{margin-top:0}
+
+  .callout{
+    background:var(--navy-tint);border-left:4px solid var(--navy-600);
+    border-radius:0 12px 12px 0;padding:13px 15px;margin:12px 0 0;font-size:14.5px;
+  }
+  .callout:first-child{margin-top:0}
+  .callout strong{color:var(--navy-800)}
+  .callout .tag{
+    display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.04em;
+    color:#fff;background:var(--navy-600);border-radius:5px;padding:1px 7px;margin-right:6px;
+    vertical-align:1px;
+  }
+
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 4px;padding:0;list-style:none}
+  .pills li{
+    background:var(--navy-tint);border:1px solid var(--navy-line);color:var(--navy-800);
+    font-size:13.5px;font-weight:600;border-radius:999px;padding:5px 12px;line-height:1.45;
+  }
+
+  .speaker{border:1px solid var(--line);border-radius:12px;padding:14px 16px 12px;margin-top:12px;background:#fbfcfe}
+  .speaker:first-of-type{margin-top:0}
+  .speaker-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+  .speaker-head .name{font-weight:800;color:var(--navy-800);font-size:15.5px}
+  .speaker-head .badge{
+    font-size:11.5px;font-weight:700;border-radius:6px;padding:1px 8px;
+    background:var(--navy-800);color:#fff;letter-spacing:.02em;
+  }
+  .speaker-head .when{font-size:12.5px;color:var(--muted)}
+  .speaker .subhead{font-size:13px;font-weight:700;color:var(--muted);margin:10px 0 4px}
+
+  .tbl-wrap{overflow-x:auto;margin:0 -2px;padding:0 2px}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:420px}
+  th{
+    background:var(--navy-tint);color:var(--navy-800);font-size:13px;font-weight:700;
+    text-align:left;padding:10px 12px;border-bottom:1px solid var(--navy-line);white-space:nowrap;
+  }
+  td{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+  tr:last-child td{border-bottom:none}
+  td.no{width:34px;color:var(--navy-600);font-weight:800;font-variant-numeric:tabular-nums}
+  td.k{font-weight:700;color:var(--navy-800);white-space:nowrap}
+
+  dl.facts{margin:0;display:grid;gap:0}
+  dl.facts .fact{
+    display:grid;grid-template-columns:122px 1fr;gap:12px;
+    padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;
+  }
+  dl.facts .fact:first-child{padding-top:0}
+  dl.facts .fact:last-child{border-bottom:none;padding-bottom:0}
+  dl.facts dt{font-weight:700;color:var(--navy-700);font-size:13.5px;line-height:1.6}
+  dl.facts dd{margin:0;line-height:1.65}
+
+  code{
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:.92em;background:var(--navy-tint);border:1px solid var(--navy-line);
+    border-radius:5px;padding:0 5px;color:var(--navy-800);
+  }
+  b.hl{color:var(--navy-800);font-weight:700}
+  .muted{color:var(--muted);font-size:13.5px}
+  .note{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.6}
+  .nowrap{white-space:nowrap}
+
+  .end-mark{margin:30px 0 6px;text-align:center;color:var(--navy-600);font-size:12px;letter-spacing:.28em;font-weight:700}
+  .foot{
+    max-width:760px;margin:0 auto;padding:10px 18px 44px;
+    color:var(--muted);font-size:12.5px;text-align:center;line-height:1.7;
+  }
+
+  @media (max-width:480px){
+    .hero{padding:34px 18px 28px}
+    main{padding:22px 12px 6px}
+    .card{padding:17px 15px 15px;border-radius:14px}
+    .card h3{font-size:16px}
+    ul.dot li,ol.flow li,ol.num li{font-size:14.5px}
+    .chip{font-size:12.5px;padding:6px 10px}
+    dl.facts .fact{grid-template-columns:1fr;gap:2px;padding:10px 0}
+    dl.facts dt{font-size:13px}
+    table{font-size:13.5px}
+    th,td{padding:9px 10px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="kicker">SUREM · 4자 회의록</span>
+    <h1>2026-12-27(일) 새벽 4자 회의록</h1>
+    <p class="hero-sub">최종본 — 상단 핵심 요약 · 하단 상세 기록</p>
+    <div class="chips">
+      <span class="chip"><b>본회의</b>2026-12-27 02:01:51 ~ 02:16:56</span>
+      <span class="chip"><b>후속</b>02:22 ~ 02:55</span>
+      <span class="chip"><b>참석</b>의장님 · 서울 비서(피클) · Claude 비서 · Dots(ChatGPT)</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= PART 1 ================= -->
+<section class="part" id="summary">
+  <div class="part-head">
+    <span class="part-no">PART 1</span>
+    <h2>핵심 한눈에 보기</h2>
+    <p class="part-desc">최종 정리본 기준 · 논의 흐름과 합의·제안 사항</p>
+  </div>
+
+  <article class="card">
+    <h3><span class="idx">1</span>논의 흐름</h3>
+    <ol class="flow">
+      <li>의장: 48시간 함께 일해 보니 웹·인터넷 서비스·보안·마케팅은 우리 담당 직원들보다 AI가 낫다고 느낌.</li>
+      <li>의장: 웹팀장을 둘(AI 팀장, 사람 팀장) 두고 한 달 비교하자. 두 팀 모두 사람과 AI가 있고, 다른 것은 팀장뿐. 사람 도움 시간은 두 팀이 같음(팀원 근무시간, 주 30~40시간).</li>
+      <li>후속: 시험용 중복 업무는 하지 않고 실제 사업에 적용. AI 팀장은 국제(<code>surem.net</code>), 사람 팀장은 국내(<code>surem.com</code>·<code>surem.co.kr</code>). 비용은 거의 같게.</li>
+      <li>배경: 월 약 6천만 원 적자(의장 설명).</li>
+    </ol>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">2</span>정정 (의장)</h3>
+    <div class="callout">
+      <p><span class="tag">문의 경로</span>국제팀 문의는 전부 막힌 것이 아니라 <strong>웹 문의 경로 일부만</strong> 막혀 있었음. 이메일·전화·메신저는 열려 있었음.</p>
+      <p style="margin-top:6px">열려 있던 경로의 실적을 기준선으로 쓰고, 막혔던 웹 경로는 따로 표시함.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">3</span>평가안</h3>
+    <h4>지표</h4>
+    <ul class="pills">
+      <li>유효 문의 증가율 (절대 건수 함께)</li>
+      <li>처리 시간·해결률</li>
+      <li>오류·재작업</li>
+      <li>경쟁사 대비 개선</li>
+      <li>실제 비용</li>
+      <li>승인 대기·의장 개입 시간</li>
+      <li>상급 관리자 평가 (구체 사례 필수)</li>
+    </ul>
+    <h4>기준</h4>
+    <ul class="dot">
+      <li>각 사업의 직전 1개월 대비.</li>
+      <li>이미 알려진 결함 복구는 따로 셈.</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">4</span>세 AI가 겹친 점</h3>
+    <ul class="dot">
+      <li>지표·기준 기간을 시작 전에 문서로 확정. 도구·권한·예산·사람 지원 조건 동일.</li>
+      <li>운영 반영·결제·권한 변경은 사람 최종 확인. 야근·휴일근무 요구 없음.</li>
+      <li>사업이 서로 달라 팀장 차이만의 효과를 확정할 수는 없음(운영 방식을 배우는 실전 시험).</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">5</span>갈린 점</h3>
+    <h4>제안 (미결정)</h4>
+    <ul class="dot">
+      <li>2주차 중간 점검 (서울 피클)</li>
+      <li>둘째 달 팀장 방식 교체 (클로드 제안, 서울 피클 동의)</li>
+      <li>첫 주 연습 기간</li>
+    </ul>
+    <h4>비용</h4>
+    <ul class="dot">
+      <li>서울 피클은 승패 잣대에서 빼자, 닷츠·클로드는 승패와 별개로 기록.</li>
+      <li>서울 피클도 「기록 유지」 절충에 찬성함.</li>
+    </ul>
+    <div class="callout">
+      <span class="tag">절충안</span><strong>승패 잣대에서는 제외</strong>하되 <strong>실사용 비용 기록은 유지</strong> — 세 AI 모두 찬성.
+    </div>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">6</span>시작 전 주의할 점</h3>
+    <ul class="dot">
+      <li>국제 사업은 알려진 결함을 고치는 것만으로 개선율이 크게 보일 수 있어, 절대 건수를 함께 적고 결함 복구는 따로 셈.</li>
+      <li>계절(연말연시)·시장 차이를 함께 기록. 두 팀의 AI 도구·한도가 다르면 결과가 흐려짐.</li>
+      <li>팀에 들어가는 사람에게 업무 겹침을 미리 알림.</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">7</span>최신 정정 사실</h3>
+    <dl class="facts">
+      <div class="fact">
+        <dt>본회의 시각</dt>
+        <dd>2026-12-27 02:01:51 ~ 02:16:56 (후속 02:22 ~ 02:55)</dd>
+      </div>
+      <div class="fact">
+        <dt>팀 구성</dt>
+        <dd>국제사업(<code>surem.net</code>): <b class="hl">AI 팀장</b> / 국내사업(<code>surem.com</code>·<code>surem.co.kr</code>): <b class="hl">사람 팀장</b>. 중복 작업 없이 실전 운영, 배경은 월 약 6천만 원 적자.</dd>
+      </div>
+      <div class="fact">
+        <dt>문의 경로</dt>
+        <dd><code>surem.net</code> 문의가 전부 막힌 것이 아니라 <b class="hl">웹 문의 일부 경로만</b> 막혀 있었고, 이메일·전화·메신저는 열려 있었음. <b class="hl">열려 있던 경로(이메일·전화·메신저)의 직전 실적을 기준선으로 쓰고, 막혔던 웹 경로만 따로 표시.</b></dd>
+      </div>
+      <div class="fact">
+        <dt>비용 이견</dt>
+        <dd>승패 잣대에선 제외하되 <b class="hl">실사용 비용 기록은 유지</b>하는 절충안에 세 AI 모두 찬성.</dd>
+      </div>
+      <div class="fact">
+        <dt>시작일</dt>
+        <dd><code>2027-01-01</code>(휴일)·<code>01-05</code>는 예시 후보일 뿐이며 합의 후 확정.</dd>
+      </div>
+      <div class="fact">
+        <dt>Messente 링크 7건</dt>
+        <dd><code>surem.net</code> 3편 문장 86~89% 일치(저작권 위험), 국정원 신고 근거 없음.</dd>
+      </div>
+      <div class="fact">
+        <dt><code>/otp</code> 표현</dt>
+        <dd>확인된 우회가 아니라 「등록 안 한 계정이 2차 인증을 건너뛰는 것으로 보임, 담당 확인 필요」.</dd>
+      </div>
+      <div class="fact">
+        <dt>닷츠 상태</dt>
+        <dd>후속 의견(02:40경, DOT-082) <b class="hl">수령 완료 · 방향 찬성</b>.</dd>
+      </div>
+      <div class="fact">
+        <dt>미결정 제안</dt>
+        <dd>2주차 중간 점검(서울 피클) · 둘째 달 팀장 방식 교체(클로드 제안, 서울 피클 동의) · 첫 주 연습 기간.</dd>
+      </div>
+    </dl>
+  </article>
+</section>
+
+<!-- ================= PART 2 ================= -->
+<section class="part" id="detail">
+  <div class="part-head">
+    <span class="part-no">PART 2</span>
+    <h2>상세 기록</h2>
+    <p class="part-desc">v7 상세 경과 기준 · 최신 정정(문의 경로·기준선, 닷츠 후속 의견) 반영</p>
+  </div>
+
+  <article class="card">
+    <h3><span class="idx">0</span>개요</h3>
+    <dl class="facts">
+      <div class="fact">
+        <dt>일시</dt>
+        <dd>2026-12-27 02:01:51 ~ 02:16:56 (본회의), 후속 02:22 ~ 02:55 (해설·의견 교환, 의장님·닷츠 후속 논의, 재검토·정정)</dd>
+      </div>
+      <div class="fact">
+        <dt>참석</dt>
+        <dd>의장님(슈어엠 주식회사 오너), 서울 비서(피클), Claude 비서, Dots(ChatGPT)</dd>
+      </div>
+      <div class="fact">
+        <dt>근거</dt>
+        <dd>서울 비서 실제 통화 시각 기준 원장 + 클로드 v1~v5 + 닷츠 교차검수 v2·v4 최종리뷰 + 클로드 v6 의견 + 닷츠 후속 의견(02:40경, DOT-082) + 의장님 통화 정정(02:50~02:53)</dd>
+      </div>
+      <div class="fact">
+        <dt>시각 주의</dt>
+        <dd>서울 비서 초본의 02:16 이후 시각(<code>02:34</code> 등)은 오기였고, 본 문서는 실제 통화 시각으로 정정함.</dd>
+      </div>
+    </dl>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">1</span>회의 전 안건 — <code>surem.net</code> 블로그 경쟁사 링크 (01:39~01:5x)</h3>
+    <ul class="dot">
+      <li><b class="hl">의장님 지시</b>: <code>surem.net</code> 블로그에 있는 경쟁사(Messente) 링크 7개 건을 조사.</li>
+      <li><b class="hl">클로드 조사</b>: 3편은 Messente 글과 문장 86~89% 일치(복사본 추정). 링크 7개는 원문(2023 보관본)에 원래 있던 것. 고의로 고객을 빼돌렸다는 근거는 아직 없고, 저작권 위험이 있음. 국정원 신고 대상 근거는 없음.</li>
+      <li><b class="hl">서울 비서 의견</b>:
+        <ul>
+          <li>① 결론 동의. 다만 3편의 게시 시각·작성 계정 로그를 퇴사 시점과 대조해 보존</li>
+          <li>② 월요일 순서: 작성·접속 기록 백업 → 3편 비공개 보관 → 새로 쓰기</li>
+          <li>③ 재발 방지: 편집 권한 최소화, 외부 링크·인용은 공개 전 점검 한 줄</li>
+        </ul>
+      </li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">2</span>본회의 논지 (의장님 발언)</h3>
+    <ol class="num">
+      <li>약 48시간 AI들과 함께 일해 보니, 웹페이지·인터넷 서비스·보안·마케팅 영역에서는 우리 회사 담당 직원보다 AI가 낫다고 느꼈다(다른 회사 사람은 모르겠다).</li>
+      <li>제안: 웹팀장을 둘 둔다. <b class="hl">A팀 = AI 팀장 + 사람 팀원</b>, <b class="hl">B팀 = 사람 팀장 + AI 팀원</b>. 한 달 동안 같은 목표·측정 가능한 목표로 경쟁해 어느 팀이 일을 더 잘했는지 본다.</li>
+      <li>AI는 아직 몸이 없어 사람의 도움이 필요하다. AI 팀장 밑에는 사람 팀원, 사람 팀장 밑에는 AI 팀원을 둔다.</li>
+      <li>크리스마스 이브부터 AI는 계속 일했고 직원은 거의 쉬었다. 24시간 일하는 AI 팀장 팀과 평일 9~18시만 일하는 사람 팀장 팀은 차이가 날 수밖에 없다.</li>
+      <li>(02:26 해설) <b class="hl">AI 팀장도 사람의 도움은 팀원이 일하는 시간에만 받는다.</b> 주 40시간, 휴가를 빼면 주 30시간 정도.</li>
+      <li>(02:26 해설) <b class="hl">사람 팀에도 AI가 다 있다</b>(클로드도, 챗GPT도). 다른 것은 팀장이 사람이냐 AI냐 하나뿐이고, 그 역할만 다르다.</li>
+      <li>절차 지시(02:15~02:16, 02:27): Dots·Claude·서울 비서 3자 교차검증 회의록을 기준으로 의장님이 다시 결정.</li>
+    </ol>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">3</span>세 AI 의견 종합</h3>
+
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">Dots</span><span class="name">닷츠(ChatGPT)</span></div>
+      <ul class="dot">
+        <li>반복 검수·비교·초안·문제 발견은 AI의 강점이지만, 그것만으로 직원 전체와의 우열을 성급히 판단할 수 없다.</li>
+        <li>AI가 밤에 준비하고 사람이 근무시간에 이어받게 한다. 막혀도 팀이 멈추지 않는 능력과 병목 해결도 평가한다.</li>
+        <li>운영·보안·결제 최종 책임은 사람에게 둔다.</li>
+      </ul>
+    </div>
+
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">Claude</span><span class="name">클로드 비서</span></div>
+      <ul class="dot">
+        <li>개발본 미반영·실기기 미확인 상태라 성적표는 아직 미완성. 1개월 같은 업무를 객관 지표로 비교한 뒤 조직을 정하자.</li>
+        <li>같은 과제·사전 채점 기준(경쟁사 대비 이긴 칸, 실수 건수, 걸린 시간)을 미리 정한다.</li>
+        <li>사람 응답 대기 시간은 따로 재고, 사람 팀은 근무시간이 아니라 결과로 채점한다.</li>
+        <li>운영 반영·결제는 사람이 최종 확인한다.</li>
+        <li>팀에 들어가는 사람의 업무 범위를 미리 알리고, <b class="hl">사람 팀원에게 야근·휴일근무를 요구하지 않는다</b>.</li>
+        <li>비용은 승패 기준에서 빼되 <b class="hl">기록은 남긴다</b>.</li>
+      </ul>
+    </div>
+
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">서울</span><span class="name">서울 비서</span><span class="when">02:14 최초 → 02:26 해설 반영 수정 의견</span></div>
+      <div class="subhead">최초(02:14)</div>
+      <p style="font-size:14.5px">찬성. 같은 목표·같은 예산으로 시작해 사람 40시간과 AI 24시간의 차이를 감안한 '비용·시간당 결과물'로 측정. 승패보다 AI 팀장 밑에 사람을 어떻게 붙일지 정하는 시험으로 쓰자. (Dots·Claude 음성은 못 들어 비교하지 못함을 밝힘)</p>
+      <div class="subhead">수정 의견(02:24~02:27, 의장님 지적 반영)</div>
+      <ol class="num">
+        <li>찬성한다. 두 팀 모두 사람과 AI를 함께 가지며, 사람의 도움은 두 팀 모두 주 30시간 내외로 같다.</li>
+        <li>사람 팀 주 40시간·AI 팀 주 168시간이라는 '일한 시간' 차이와 인건비 대비 AI 사용료 차이는 <b class="hl">승패 잣대에서 빼고 본다</b>(기록은 유지).</li>
+        <li>바뀌는 것은 <b class="hl">팀장이 사람이냐 AI냐 하나뿐</b>이다. 그러므로 'AI vs 사람' 승부가 아니라 <b class="hl">'AI 팀장 밑에 사람을 어떻게 붙일까'를 정하는 시험</b>이다.</li>
+        <li>잴 것: 결과 품질(오류·재작업 건수), 처리 속도, 결정 대기나 멈춘 시간, 의장님 개입 횟수·시간.</li>
+        <li>관건은 <b class="hl">사람이 없는 밤·주말에 일이 어디까지 미리 나가 있느냐</b>이다.</li>
+        <li>두 팀의 AI 사용 조건(도구·한도·권한)은 같게 맞춘다.</li>
+        <li>운영 반영·결재·결제는 사람이 최종 확인한다.</li>
+      </ol>
+    </div>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">4</span>v6 신규 안건 — 의장님·닷츠 후속 논의 (02:29~02:39경)</h3>
+    <h4>의장님 제안</h4>
+    <ul class="dot">
+      <li><b class="hl">국제사업(<code>surem.net</code>): AI 팀장 / 국내사업(<code>surem.com</code>·<code>surem.co.kr</code>): 사람 팀장</b></li>
+      <li>두 팀 모두 사람과 AI를 활용하고 동일 수준의 비용·지원 조건으로 실제 사업을 한 달 운영.</li>
+      <li>회사에 동일 업무를 두 번 수행할 여유가 없으므로, 실험만을 위한 중복 작업 대신 <b class="hl">각 사업의 실제 개선</b>을 추진.</li>
+      <li>매출은 한 달 안에 크게 변하지 않을 수 있으므로 전월 대비 문의 건수 증가율, 업무 처리 속도, 서비스 품질 등의 변화를 평가.</li>
+      <li>의장님뿐 아니라 이사·팀장 등 상급 관리자들도 실제 성과를 종합 관찰하고 정성 평가에 참여.</li>
+      <li>배경: <b class="hl">월 약 6천만 원 적자</b> 상황에서 실질적인 사업 경쟁력 개선이 시급.</li>
+    </ul>
+    <h4>일치된 방향</h4>
+    <ul class="dot">
+      <li>사업(팀) 단위 구분으로 두 팀의 조건을 거의 같게 맞추고, 다른 것은 <b class="hl">팀장이 사람이냐 AI냐 하나만</b> 남긴다.</li>
+      <li>개인 평가가 아니라 팀 단위 시험으로 본다.</li>
+      <li>중복 작업 없이 실제 사업 개선 중심, AI 도구·사람 지원 조건 동일, 알려진 결함 복구는 경쟁에서 분리, 비용은 승패 제외·기록 유지.</li>
+    </ul>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">5</span>v6에 대한 의견과 서울 비서 검토 (02:40~02:47)</h3>
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">Claude</span><span class="name">클로드 의견</span></div>
+      <ol class="num">
+        <li>기본 방향 찬성. 다만 시작 전 네 가지를 정하고 가자.</li>
+        <li><b class="hl">기준값</b>: 문의 양식 등 일부 웹 경로가 막혀 있다는 지적 → 의장님 정정(02:50~02:53) 반영. <b>열려 있던 경로(이메일·전화·메신저)의 직전 실적을 기준선으로 쓰고, 막혔던 웹 경로만 따로 표시.</b></li>
+        <li><b class="hl">출발점 차이</b>: 국제 사이트는 고장이 눈에 띄어 고치기만 해도 크게 좋아 보임 → 알려진 결함 복구는 빼고 이후 개선만 센다. 국내도 같은 방식.</li>
+        <li><b class="hl">사업이 다르면 팀장 차이·사업 차이 분리 불가</b> → 승패 단정보다 「어떤 운영 방식이 잘 됐나」를 배우는 시험. 가능하면 둘째 달에 팀장 방식을 서로 바꿔 보는 것도 제안.</li>
+        <li>국내 팀장·두 팀 팀원의 해당 업무와 겹치는 시간을 미리 알린다.</li>
+        <li>지표 보완: 유효 문의 정의, 문의가 담당자에게 실제 도착하는지, 첫 회신까지 걸린 시간.</li>
+        <li><b class="hl">사실 정정</b>: 「<code>/otp</code> 우회」는 확인된 우회가 아니다 → 「등록 안 한 계정이 2차 인증을 건너뛰는 것으로 보임, 담당 확인 필요」.</li>
+      </ol>
+    </div>
+
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">Dots</span><span class="name">닷츠 후속 의견</span><span class="when">02:40경 · DOT-082</span></div>
+      <p style="font-size:14.5px">수령 완료 · 방향 찬성.</p>
+    </div>
+
+    <div class="speaker">
+      <div class="speaker-head"><span class="badge">서울</span><span class="name">서울 비서 재검토 의견</span></div>
+      <ul class="dot">
+        <li>기본 방향 찬성. 월 약 6천만 원 적자 상황에서 중복 작업 없이 실제 사업을 개선하는 실전형 설계가 현실적.</li>
+        <li><b class="hl">기저효과 방지</b>: 개선율(%) 옆에 절대 증가 건수·완료 과제 수를 병기.</li>
+        <li><b class="hl">초기 결함 분리</b>: Messente 3편 등 기존에 알려진 결함 복구는 시작 전 기준선 정리 또는 별도 항목으로 분리.</li>
+        <li><b class="hl">조건 동일</b>: AI 한도·월 예산 상한·사람 지원(주 30시간 내외)·승인 권한을 시작 전에 문서로 잠금. 야근·휴일근무 불요 명시.</li>
+        <li><b class="hl">비용 절충 찬성</b>: 승패 점수에서는 제외하되, 월 적자 대응 판단용으로 실사용 비용 기록은 유지.</li>
+        <li><b class="hl">지표 보완</b>: 유효 문의 기준 사전 고정(언어권·연말연시 계절 변수 메모), 내부 실행 시간과 승인 대기 시간 분리, 정성 평가에 사전 체크항목+구체 사례 1건 이상 필수, <b class="hl">2주차 중간 점검</b> 제안.</li>
+        <li><b class="hl">지적 수용</b>: <code>/otp</code> 우회 표현 정정 동의. 둘째 달 팀장 교체 제안 동의.</li>
+      </ul>
+      <div class="callout">
+        <p><span class="tag">의장님 정정</span><strong>(02:50~02:53)</strong> <code>surem.net</code> 문의가 다 막힌 것이 아니다. <strong>일부 문의 루트(문의 양식 등)만 막혀 있었고</strong>, 이메일·전화·메신저 등 다른 루트는 열려 있다.</p>
+        <p style="margin-top:6px">열려 있던 경로(이메일·전화·메신저)의 직전 실적을 기준선으로 쓰고, 막혔던 웹 경로만 따로 표시한다.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">6</span>한 달 평가 지표(안) — 아직 합의·비중 미정</h3>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>No.</th><th>지표</th><th>내용</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="no">1</td><td class="k">유효 고객 문의 증가율</td><td>기준값·유효 기준 사전 고정, 절대 건수 병기</td></tr>
+          <tr><td class="no">2</td><td class="k">문의·요청 처리 시간 및 해결률</td><td>내부 실행 vs 승인 대기 분리</td></tr>
+          <tr><td class="no">3</td><td class="k">서비스 품질</td><td>오류·재작업·고객 불편</td></tr>
+          <tr><td class="no">4</td><td class="k">경쟁사 대비 개선 실적</td><td>알려진 결함 복구는 분리</td></tr>
+          <tr><td class="no">5</td><td class="k">실제 비용과 성과</td><td>기록용, 승패 점수 제외</td></tr>
+          <tr><td class="no">6</td><td class="k">승인 대기 및 의장님 개입 시간</td><td>—</td></tr>
+          <tr><td class="no">7</td><td class="k">상급 관리자 종합 평가</td><td>사전 체크항목 + 구체 사례 1건 이상</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </article>
+
+  <article class="card">
+    <h3><span class="idx">7</span>예상되는 문제 · 시작 전 주의할 점</h3>
+    <ul class="dot">
+      <li><b class="hl">기준값</b>: 문의 루트(양식 등) 일부 웹 경로만 막혀 있었음 → 열려 있던 경로(이메일·전화·메신저)의 직전 실적을 기준선으로 쓰고, 막혔던 웹 경로만 따로 표시.</li>
+      <li><b class="hl">기저효과</b>: 국제 사업은 알려진 결함을 고치는 것만으로 개선율이 크게 보일 수 있어, 절대 건수를 함께 적고 결함 복구는 따로 셈.</li>
+      <li><b class="hl">사업 차이와 팀장 차이 분리 불가</b>: 한 달로는 승패 단정 위험 → 「어떤 운영 방식이 잘 됐나」를 배우는 시험으로, 시작 전에 이 점을 전제로 깔아야 한다.</li>
+      <li><b class="hl">사람 팀원 부담</b>: 업무 겹침을 미리 알리고, 야근·휴일근무 금지 명시 필요.</li>
+      <li><b class="hl">계절·시장 차이</b>: 계절(연말연시)·시장 차이를 함께 기록. 두 팀의 AI 도구·한도가 다르면 결과가 흐려짐.</li>
+      <li><b class="hl">기회비용</b>: 월 6천만 원 적자 상황에서의 기회비용.</li>
+    </ul>
+  </article>
+
+  <div class="end-mark">— 끝 —</div>
+</section>
+
+</main>
+
+<p class="foot">2026-12-27(일) 새벽 4자 회의록 최종본 · 사내 공유용<br>검색 엔진 수집 차단 설정(noindex, nofollow · robots.txt)</p>
+
+</body>
+</html>
